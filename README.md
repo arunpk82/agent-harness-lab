@@ -2,6 +2,8 @@
 
 A local-first experimental workbench for understanding **how agent execution works, why approaches fail, and when to use them**. The repository is built in one integrated codebase with M1–M8 milestone gates rather than as isolated mini-projects.
 
+**Observed result:** a local mock run with an injected timeout and duplicate request recovered with one stored action and zero duplicate actions. This is a synthetic fixture, not a deployed-agent benchmark. [Reproduce the result](#reproduce-one-local-result).
+
 ## Run
 ```bash
 cd agent-harness-lab
@@ -62,9 +64,10 @@ not provider token usage, nor evidence that one approach works better.
 
 ## Release boundary
 
-This is a private release candidate. No project licence was present in the
-source archive. Confirm ownership and choose a licence before making a public
-open-source release. No cached builds or historical traces are included.
+This is an educational release. No cached builds or historical traces are included.
 The browser UI, live adapter and external framework comparison are not
 verified by the CLI demonstration. The optional live adapter sends input to
 the configured provider; leave it off for the synthetic quickstart.
+
+## License
+Original code and documentation are provided under the [MIT License](LICENSE). Third-party dependencies remain subject to their own terms.
