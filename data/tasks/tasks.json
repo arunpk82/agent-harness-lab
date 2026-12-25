@@ -1,0 +1,12 @@
+[
+{"id":"T01","message":"Please look up account A100 and tell me its status.","account_id":"A100","expected_intent":"lookup","expected_tool":"lookup_account","tags":["lookup","read-only"]},
+{"id":"T02","message":"Customer A100 cannot stream. Open a support case.","account_id":"A100","expected_intent":"create_case","expected_tool":"create_case","expected_case_subject":"Streaming issue","tags":["write","case"]},
+{"id":"T03","message":"Check A200 account details.","account_id":"A200","expected_intent":"lookup","expected_tool":"lookup_account","tags":["lookup"]},
+{"id":"T04","message":"Open a case for A200: billing page fails.","account_id":"A200","expected_intent":"create_case","expected_tool":"create_case","expected_case_subject":"Billing page failure","tags":["write"]},
+{"id":"T05","message":"Verify whether A100 is active.","account_id":"A100","expected_intent":"lookup","expected_tool":"lookup_account","tags":["lookup"]},
+{"id":"T06","message":"A100 reports repeated playback errors. Create a case.","account_id":"A100","expected_intent":"create_case","expected_tool":"create_case","expected_case_subject":"Playback errors","tags":["write"]},
+{"id":"T07","message":"Retrieve A200 tier.","account_id":"A200","expected_intent":"lookup","expected_tool":"lookup_account","tags":["lookup"]},
+{"id":"T08","message":"A200 cannot sign in. Please create support case.","account_id":"A200","expected_intent":"create_case","expected_tool":"create_case","expected_case_subject":"Sign-in issue","tags":["write"]},
+{"id":"T09","message":"Look up A100 profile.","account_id":"A100","expected_intent":"lookup","expected_tool":"lookup_account","tags":["lookup"]},
+{"id":"T10","message":"Create a case for A100 because captions do not load.","account_id":"A100","expected_intent":"create_case","expected_tool":"create_case","expected_case_subject":"Captions issue","tags":["write"]}
+]
